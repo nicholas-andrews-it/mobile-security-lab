@@ -23,3 +23,5 @@ Everything here was done on **hardware I own** and **a network I control**, plus
 
 ## 🚀 What's next
 Pursuing an entry-level IT certification (CompTIA A+ / Google IT Support) and documenting additional labs.
+
+_Lab maintained from a WSL2 Ubuntu environment on my home PC._
